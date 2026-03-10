@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meal Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+    <div class="card">
+
+    <h1>{{ meal['name'] }}</h1>
+
+    <h2>Ingredients</h2>
+    <p>{{ meal['ingredients'] }}</p>
+
+    <h2>Recipe</h2>
+    <p>{{ meal['recipe']}}</p>
+
+
+    <div class="button-row">
+
+    <a class="action-btn" href="/edit-meal/{{ meal['id'] }}">Edit Meal</a>
+
+    <form action="/delete-meal/{{ meal['id'] }}" method="POST">
+        <button class="action-btn" type="submit">Delete Meal</button>
+    </form>
+
+    <a class="action-btn" href="/">Back Home</a>
+
+    </div>
+
+    </div>
+
+    </div>
+</body>
+</html>

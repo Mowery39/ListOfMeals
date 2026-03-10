@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Meal Planner</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+    <div class="container">
+    <div class="card">
+
+    <h1>The Mallory Meal Planner</h1>
+
+    <p>Meals for the family!</p>
+
+    <a href="/add-meal">Add a New Meal</a>
+
+    <h2>Saved Meals</h2>
+
+    {% if meals %}
+        <ul>
+            {% for meal in meals %}
+            <li>
+                <a href="/meal/{{ meal['id'] }}">{{ meal['name'] }}</a>
+            </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No meals added yet.</p>
+    {% endif %}
+     </div>
+     </div>
+    </body>
+</html>

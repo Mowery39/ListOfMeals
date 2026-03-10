@@ -59,7 +59,7 @@ ListOfMeals
 Clone the repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/ListOfMeals.git
+git clone https://github.com/mower39/ListOfMeals.git
 ```
 
 Navigate to the project folder
@@ -108,7 +108,7 @@ http://127.0.0.1:5000
 
 ## Purpose
 
-This project was built to practice full-stack development concepts including:
+This project was built to practice full-stack development concepts, including:
 
 - Flask routing
 - Handling form submissions

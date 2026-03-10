@@ -1,4 +1,4 @@
-# 🍽 ListOfMeals
+# ListOfMeals
 
 ListOfMeals is a simple Flask web application that allows users to store, view, edit, and delete meals along with their ingredients and recipes.
 
